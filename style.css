@@ -1,0 +1,6 @@
+.navbar { background: #1b3a6b; }
+body { background: #f2f5fa; }
+.break-row td { background: #fff3cd !important; text-align: center; font-style: italic; }
+.btn-check:checked + .btn-outline-primary { background: #1b3a6b; border-color: #1b3a6b; color: #fff; }
+.btn-outline-primary { color: #1b3a6b; border-color: #1b3a6b; }
+@media (max-width: 576px) { #days { width: 100%; } #days label { flex: 1 1 33%; } }
